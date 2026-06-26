@@ -13,7 +13,7 @@ cask "wowup-cf" do
   homepage "https://wowup.io/"
 
   auto_updates true
-  depends_on macos: ">= :catalina"
+  depends_on macos: :catalina
 
   app "WowUp-CF.app"
 
